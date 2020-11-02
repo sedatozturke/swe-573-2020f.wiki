@@ -2,7 +2,7 @@
 
 In this assignment, I studied on Markdown, Wikidata, Twitter Developer Accounts and Git.
 
-I used Github just for code before but I haven't managed all the project on Github. So, I learned about Projects section, Wiki, Issues, Labels and Milestones.
+I haven't managed all the project on Github before. So, I learned about Projects section, Wiki, Issues, Labels and Milestones.
 
 I now have a basic understanding on Markdown.
 
