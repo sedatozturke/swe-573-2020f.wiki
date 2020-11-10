@@ -1,5 +1,5 @@
 ### 1. Who will be the users of this software and how will they use it?
-### 2. What senses will be extracted from tweets? (anger, support, etc.)
+### 2. What sentiments will be extracted from tweets? (anger, support, etc.)
 ### 3. At what interval will we get data from sources? 
 ### 4. What sources can we use beside Twitter?
 ### 5. How will we understand that our prediction of senses are correct?
