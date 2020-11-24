@@ -1,7 +1,13 @@
 # Glossary
 * API: Application Programming Interface
-* Report:
-* Data Source:
+* Report: A graphical representation of an analysis.
+* Data Source: A point that application will search on Twitter or Reddit.
+* Response Analysis: Analysis of responses to specific announcements.
+* Comment Analysis: Analysis of discussions on a topic.
+* Hashtag Analysis: Analysis of tweets on a specific hashtag.
+* Topic Analysis: Analysis of general topic names.
+* Free Text: An input which allows alphanumeric texts.
+* Max Weight: Maximum number of features that a data source can effect to a result.
 
 # Functional Requirements
 ## Authentication
