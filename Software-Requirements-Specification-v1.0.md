@@ -1,3 +1,8 @@
+# Glossary
+* API: Application Programming Interface
+* Report:
+* Data Source:
+
 # Functional Requirements
 ## Authentication
 ### Login Page
@@ -69,18 +74,12 @@
 * Users shall select a Type for report. Options are: Batch and Historical.
 * Users shall select a date range for the report.
 * Users shall click the create job button to start a report generation job.
-* Users can register themselves using Sign Up page. Users will provide their information(name, email, password, country) for registeration.
-* System will send an email to registered address for verification.
-* Users can sign in by writing their credentials(email and password).
-* If users forget their password, they can click the "forgot password?" button on log in page.
-* After they write their registered email address, an email contains a link for resetting password will be sent.
-* When they click the link, a page will open and asks their new password.
 ## Data Visualization
 ### Report Details
 * Users shall click the “Show Report” button to at the end of each row of Reports list to open Report Details page.
 * Report details shows the analytics for public responses.
 * A pie chart shows the support for officials with positive or negative values.
-* A pie chart shows the sentiment like anger, happiness.
+* A pie chart shows the sentiments like anger, happiness.
 * A bar chart shows the number of responses to topics, hashtags or tweets.
 * A list shows the most populated data sources.
 * A list shows the most used words.
