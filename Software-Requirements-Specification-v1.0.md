@@ -131,3 +131,4 @@
 * PostgreSQL
 
 # Mockups
+Mockup drawings can be accessed through main directory of this repository.
