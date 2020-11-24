@@ -110,6 +110,18 @@
 * Application should not violate any GDPR rule.
 * Application must not profile any user when analyzing. All data must stay anonymous.
 
+# Scenarios
+1. User provides registered email and password incorrectly and fails to log in.
+2. User forgots his/her password and resets their password using reset password flow.
+3. User has not any registered email, creates an account. 
+4. User provides registered email and password correctly and successfully logs in.
+5. Authenticated user can display statistics about application usage on dashboard.
+6. Authenticated user can display recorded data sources in data sources list.
+7. Authenticated user can display generated reports in reports list.
+8. Authenticated user can generate a report using report generation form.
+9. Authenticated user can create a data source using data source creation form.
+10. Authenticated user can display report details by clicking a report on the report list.
+
 # Tech Stack
 * Python 3.7
 * Django
@@ -117,3 +129,5 @@
 * PRAW
 * Bootstrap v4
 * PostgreSQL
+
+# Mockups
