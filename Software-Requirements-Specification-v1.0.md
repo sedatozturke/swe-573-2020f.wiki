@@ -102,6 +102,14 @@
 * Historical reports searches the past generated reports within the date range.
 * Historical reports combines past generated reports data and shows with time info.
 
+# Non-Functional Requirements
+* Reports should be generated in less than 10 minutes. 
+* Database connection should be secure against SQL injections.
+* Generating reports should not block the usage of application.
+* Application should be compatible with working in a containerized environment.
+* Application should not violate any GDPR rule.
+* Application must not profile any user when analyzing. All data must stay anonymous.
+
 # Tech Stack
 * Python 3.7
 * Django
