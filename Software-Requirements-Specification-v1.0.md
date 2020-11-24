@@ -25,8 +25,9 @@
 # Non-Functional Requirements
 * Reports should be generated in 1 minute.
 * Database connection should be secure against SQL injections.
+* Generating Reports should not block the main application thread
 
-# Technological Infrastructure
+# Technological Stack
 * Python 3.7
 * Django
 * Tweepy
